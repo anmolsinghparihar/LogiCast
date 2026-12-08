@@ -1,13 +1,9 @@
-# ðŸšš LogiCast â€” Smart Logistics & Delivery Risk Prediction
+# LogiCast - Smart Logistics & Delivery Risk Prediction
 
-\<p align="center">
-&#x20; \<strong>Predict delivery risk. Understand logistics patterns. Make data-informed decisions.\</strong>
-\</p>
+**Predict delivery risk. Understand logistics patterns. Make data-informed decisions.**
 
-\<p align="center">
-&#x20; \<a href="[https://logicast.streamlit.app/](https://logicast.streamlit.app/)">ðŸŒ Live Demo\</a> â€¢
-&#x20; \<a href="[https://github.com/anmolsinghparihar/LogiCast](https://github.com/anmolsinghparihar/LogiCast)">ðŸ’» GitHub Repository\</a>
-\</p>
+[Live Demo](https://logicast.streamlit.app/)  
+[GitHub Repository](https://github.com/anmolsinghparihar/LogiCast)
 
 LogiCast is a machine learning application that estimates the risk of late shipment delivery using order and shipping information. Built with **Python, Scikit-learn, and Streamlit**, it combines an interactive prediction interface with logistics analytics and model evaluation.
 
@@ -15,7 +11,7 @@ LogiCast is a machine learning application that estimates the risk of late shipm
 
 ---
 
-## ðŸ“Œ Table of Contents
+## 📌 Table of Contents
 
 - [Project Overview](#-project-overview)
 - [Features](#-features)
@@ -28,13 +24,13 @@ LogiCast is a machine learning application that estimates the risk of late shipm
 - [Project Structure](#-project-structure)
 - [Installation and Setup](#-installation-and-setup)
 - [How to Use](#-how-to-use)
-- [Limitations](#ï¸-limitations)
+- [Limitations](#️-limitations)
 - [Future Improvements](#-future-improvements)
 - [Author](#-author)
 
 ---
 
-## ðŸŽ¯ Project Overview
+## 🎯 Project Overview
 
 Late deliveries can affect customer satisfaction, inventory planning, and supply-chain operations.
 
@@ -46,7 +42,7 @@ The application has three main sections:
 2. **Insights:** Explore delivery patterns, shipping-mode statistics, and feature importance.
 3. **About the Model:** Understand the model pipeline, input features, evaluation metrics, and limitations.
 
-## âœ¨ Features
+## ✨ Features
 
 - **Interactive delivery-risk prediction:** Generate predictions using shipment and order details.
 - **Quick-start examples:** Try predefined First Class and Standard Class shipment examples.
@@ -57,13 +53,13 @@ The application has three main sections:
 - **Interactive dashboard:** Navigate prediction, insights, and model information in a Streamlit interface.
 - **CSV insights:** Access aggregated analytics exported as CSV files.
 
-## ðŸŒ Live Application
+## 🌐 Live Application
 
 [https://logicast.streamlit.app/](https://logicast.streamlit.app/)
 
 The application is deployed using Streamlit Community Cloud and can be accessed through a web browser on desktop and mobile devices.
 
-## ðŸ–¥ï¸ Application Screenshots
+## 🖥️ Application Screenshots
 
 ### 1. Prediction Dashboard
 
@@ -123,7 +119,7 @@ The example displays a model score of **30.7%** and the classification **No Late
 
 ---
 
-## ðŸ“Š Dataset
+## 📊 Dataset
 
 LogiCast uses the **DataCo Supply Chain Dataset**.
 
@@ -150,7 +146,7 @@ The application uses 11 selected input features:
 
 These features represent shipment schedules, order timing, product information, and shipping context.
 
-## âš™ï¸ Machine Learning Workflow
+## ⚙️ Machine Learning Workflow
 
 The project follows a supervised machine learning workflow:
 
@@ -163,7 +159,7 @@ The project follows a supervised machine learning workflow:
 7. Load the saved pipeline in the Streamlit application.
 8. Generate predictions using user-provided shipment details.
 
-## ðŸ§  Model Architecture
+## 🧠 Model Architecture
 
 LogiCast uses a **Random Forest Classifier** inside a Scikit-learn preprocessing and prediction pipeline.
 
@@ -192,7 +188,7 @@ LogiCast uses a **Random Forest Classifier** inside a Scikit-learn preprocessing
 
 The preprocessing stage transforms numerical and categorical inputs before passing them to the classifier.
 
-## ðŸ“ˆ Model Performance
+## 📈 Model Performance
 
 The following results are from the Random Forest notebook evaluation:
 
@@ -213,7 +209,7 @@ The following results are from the Random Forest notebook evaluation:
 
 > **Evaluation note:** These metrics describe the notebook evaluation. They have not been independently recomputed from the deployed model artifact.
 
-## ðŸ› ï¸ Technology Stack
+## 🛠️ Technology Stack
 
 | Technology                | Purpose                                       |
 | ------------------------- | --------------------------------------------- |
@@ -227,42 +223,42 @@ The following results are from the Random Forest notebook evaluation:
 | Git & GitHub              | Version control and source-code hosting       |
 | Streamlit Community Cloud | Application deployment                        |
 
-## ðŸ“ Project Structure
+## 📁 Project Structure
 
 ```text
 LogiCast/
-â”‚
-â”œâ”€â”€ app.py
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ README.md
-â”œâ”€â”€ .gitignore
-â”‚
-â”œâ”€â”€ data/
-â”‚   â””â”€â”€ insights/
-â”‚       â”œâ”€â”€ feature_importance.csv
-â”‚       â””â”€â”€ shipping_mode_late_rate.csv
-â”‚
-â”œâ”€â”€ models/
-â”‚   â””â”€â”€ logicast_model.joblib
-â”‚
-â”œâ”€â”€ notebooks/
-â”‚   â””â”€â”€ 01_data_inspection.ipynb
-â”‚
-â””â”€â”€ screenshots/
-    â”œâ”€â”€ 01-prediction-dashboard.png
-    â”œâ”€â”€ 02-prediction-result.png
-    â”œâ”€â”€ 03-logistics-insights.png
-    â”œâ”€â”€ 04-shipping-analysis-feature-importance.png
-    â”œâ”€â”€ 05-model-architecture.png
-    â”œâ”€â”€ 06-model-features-evaluation.png
-    â”œâ”€â”€ 07-dataset-information-limitations.png
-    â”œâ”€â”€ 08-dashboard-overview.png
-    â””â”€â”€ 09-model-metrics-sidebar.png
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── data/
+│   └── insights/
+│       ├── feature_importance.csv
+│       └── shipping_mode_late_rate.csv
+│
+├── models/
+│   └── logicast_model.joblib
+│
+├── notebooks/
+│   └── 01_data_inspection.ipynb
+│
+└── screenshots/
+    ├── 01-prediction-dashboard.png
+    ├── 02-prediction-result.png
+    ├── 03-logistics-insights.png
+    ├── 04-shipping-analysis-feature-importance.png
+    ├── 05-model-architecture.png
+    ├── 06-model-features-evaluation.png
+    ├── 07-dataset-information-limitations.png
+    ├── 08-dashboard-overview.png
+    └── 09-model-metrics-sidebar.png
 ```
 
 The original dataset is excluded from Git to avoid committing a large data file. Ensure the trained model artifact and required insight files are available when running the application.
 
-## ðŸš€ Installation and Setup
+## 🚀 Installation and Setup
 
 ### 1. Clone the repository
 
@@ -317,7 +313,7 @@ http://localhost:8501
 
 > **Important:** The trained model artifact must be present at the expected path in the `models/` directory. Check the repository files before running the application.
 
-## ðŸ§­ How to Use
+## 🧭 How to Use
 
 1. Start the application.
 2. Open the Predict section.
@@ -327,7 +323,7 @@ http://localhost:8501
 6. Open Insights to explore logistics statistics and feature importance.
 7. Open About the Model to review the pipeline, features, evaluation results, and limitations.
 
-## âš ï¸ Limitations
+## ⚠️ Limitations
 
 - Predictions are estimates, not guaranteed delivery outcomes.
 - Model scores are not calibrated probabilities.
@@ -336,7 +332,7 @@ http://localhost:8501
 - The model uses selected shipment features and may not capture every factor affecting delivery.
 - Reported evaluation metrics are notebook results and have not been independently recomputed from the deployed model artifact.
 
-## ðŸ”® Future Improvements
+## 🔮 Future Improvements
 
 - Validate the model using a chronological or newer holdout dataset.
 - Improve recall for late-delivery cases.
@@ -347,7 +343,7 @@ http://localhost:8501
 
 ---
 
-## ðŸ‘¨â€ðŸ’» Author
+## 👨‍💻 Author
 
 **Anmol Singh Parihar**
 
@@ -357,4 +353,4 @@ http://localhost:8501
 
 ---
 
-\<p align="center">   If you find this project useful, consider giving the repository a â­ \</p>
+<p align="center">   If you find this project useful, consider giving the repository a ⭐ </p>
