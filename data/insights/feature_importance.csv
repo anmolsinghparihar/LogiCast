@@ -1,0 +1,12 @@
+feature,importance
+Shipping Mode,0.584955
+Days for shipment (scheduled),0.328657
+Order Day,0.021703
+Order Region,0.014544
+Order Month,0.011481
+Category Name,0.011467
+Order Day of Week,0.011337
+Order Item Quantity,0.005216
+Order Item Product Price,0.005184
+Market,0.003115
+Is Weekend,0.002341
